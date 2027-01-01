@@ -1,0 +1,20 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.tmp
+.venv/
+venv/
+
+# ---- 本地环境 / 凭据 ----
+.env
+.env.*
+*.local
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- 构建中间产物（docs/ 下的正式产物要提交）----
+docs/*.tmp
