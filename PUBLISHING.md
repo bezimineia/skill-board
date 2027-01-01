@@ -51,10 +51,11 @@ Compress-Archive -Path "$stage\*" -DestinationPath ".\skill-board-$version.zip" 
 
 【名称】skill-board
 【一句话介绍】扫描本机已安装的 Trae skills 与插件，生成可搜索、带 GitHub star 与推荐页的可视化网页。
-【仓库】https://github.com/<用户名>/skill-board
+【仓库】https://github.com/bezimineia/skill-board
+【在线演示】https://bezimineia.github.io/skill-board/
 【许可证】MIT
 【版本】1.0.0
-【试用方式】README 中有「快速开始」，一条 python 命令即可生成页面。
+【试用方式】在线演示可直接打开；本地试用见 README 的「快速开始」，一条 python 命令即可生成页面。
 
 【它解决什么问题】
 装了越来越多 skill 和插件以后，很难知道自己装了什么、来源是哪个仓库、值不值得留。
@@ -74,9 +75,9 @@ Compress-Archive -Path "$stage\*" -DestinationPath ".\skill-board-$version.zip" 
 如果需要补充材料（截图、演示视频、隐私说明），我可以随时提供。
 期待您的回复，谢谢！
 
-<姓名>
-<联系邮箱>
-<GitHub 主页>
+【署名】bezimineia
+【联系邮箱】2950517752@qq.com
+【GitHub】https://github.com/bezimineia
 ```
 
 ## 五、被拒或暂无回复时的替代方案
